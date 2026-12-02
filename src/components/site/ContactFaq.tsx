@@ -27,6 +27,11 @@ const faqSections = [
         answer:
           'Yes. On the Our Cookies page, choose Compare cookies to jump to the comparison section and review the available cookies side by side.',
       },
+      {
+        question: 'How should I store the cookies to keep them fresh?',
+        answer:
+          'To keep your cookies soft on the inside and crisp on the outside, store them in an airtight container at room temperature for up to 5 days.',
+      },
     ],
   },
   {
@@ -36,6 +41,11 @@ const faqSections = [
         question: 'Do your cookies contain allergens?',
         answer:
           'Cookies may contain common allergens such as wheat, milk, eggs, nuts or soy. Always check the available ingredient information. This educational website does not guarantee that any product is allergen-free.',
+      },
+      {
+        question: 'Where can I check nutritional values and calorie counts?',
+        answer:
+          'Nutritional details and ingredient overviews are listed per cookie on the Our Cookies page so you can easily review them before choosing.',
       },
       {
         question: 'Are vegan or gluten-free cookies available?',
@@ -81,6 +91,11 @@ const faqSections = [
         question: 'Why was this website created?',
         answer:
           'This website was created to practise web development, user experience, accessibility and teamwork.',
+      },
+      {
+        question: 'How can I share feedback about the website?',
+        answer:
+          'We love hearing your thoughts! You can reach out to our team using the contact form at the bottom of this page.',
       },
     ],
   },
