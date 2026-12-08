@@ -95,7 +95,7 @@ const faqSections = [
       {
         question: 'How can I share feedback about the website?',
         answer:
-          'We love hearing your thoughts! You can reach out to our team using the contact form at the bottom of this page.',
+          'We love hearing your thoughts! You can reach out to our team using the contact form at the bottom of this page, feel free to do this.',
       },
     ],
   },
